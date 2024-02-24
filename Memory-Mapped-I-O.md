@@ -5,3 +5,11 @@ Port mapped I/O uses special CPU instructions which are designed for specificall
 ## Memory Mapped I/O
 Memory Mapped I/O does not need any special instructions,each register assined to a memory addressvin the normal memory address space of the CPU.Mmeory Mapped I/O is peformed by the the native load and store instructions of the processors.
 Therefore, memory mapped I/O is more convenient way to interface I/O devices.
+
+##Memory Mapping function
+CPU can only access the virtual address and can't directly write the data to the register address,CPU much obtain the virtual address corresponding to the register physical address address, to convert between physical and virtual address, we need ioremap and iounmap functions.
+
+##ioremap
+ioremap function is used to obtain the virtual address coressponding to the specified physical address space.
+##iounmap
+iounmap function is used release the mapped memory by the ioremap function.
